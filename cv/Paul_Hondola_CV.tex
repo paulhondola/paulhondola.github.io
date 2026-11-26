@@ -1,198 +1,150 @@
-%-------------------------
-% Author : Paul Hondola
-% License : MIT
-%------------------------
+% Paul Hondola's CV
+% License: MIT
 
-\documentclass[a4paper, 10pt]{article}
+\documentclass[a4paper,11pt]{article}
 
-\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[english]{babel}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames, dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
-\usepackage{tabularx}
 \input{glyphtounicode}
+\pdfgentounicode=1
+\pdfinterwordspaceon
+\hypersetup{pdftitle={Paul Hondola - CV},pdfauthor={Paul Hondola}}
 
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.75in}
-\addtolength{\textheight}{1.6in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.4in}
 
-% Slightly tighter bullets (space above each list is left untouched)
-\setlist[itemize]{itemsep=1pt, parsep=0pt, topsep=2pt}
-
-\urlstyle{same}
-
+\pagestyle{empty}
 \raggedbottom
 \raggedright
-\setlength{\tabcolsep}{0in}
+\urlstyle{same}
 
-% Sections formatting
-\titleformat{\section}{ \vspace{-4pt}\scshape\raggedright\large }{}{0em}{}[
-\color{black}
-\titlerule
-\vspace{-5pt}
-]
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=2pt,parsep=0pt,topsep=2pt}
 
-% Ensure that generate pdf is machine readable/ATS parsable
-\pdfgentounicode=1
-
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[1]{ \item\small{ {#1 \vspace{-2pt}} } }
-
-\newcommand{\resumeSubheading}[4]{
-\vspace{3pt}
-\item
-\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-	\textbf{#1}       & #2                 \\
-	\textit{\small#3} & \textit{\small #4} \\
-\end{tabular*}
-\vspace{-3pt}
+\newcommand{\resumeHeading}[3]{%
+	\par\addvspace{5pt}%
+	\textbf{#1}\enspace\textbar\enspace{\small #2}\par
+	{\small\textit{#3}}\par
 }
-
-\newcommand{\resumeSubSubheading}[2]{ \item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-	\textit{\small#1} & \textit{\small #2} \\
-\end{tabular*}
-\vspace{-3pt}
-}
-
-\newcommand{\resumeProjectHeading}[2]{ \item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-	\small#1 & #2 \\
-\end{tabular*}
-\vspace{-2pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}
-\vspace{-4pt}}
-
-\renewcommand{\labelitemii}{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}
-\vspace{-2pt}}
 
 \begin{document}
-	%----------HEADING----------
-
 	\begin{center}
-		\textbf{\Huge \scshape Paul Hondola} \\
-		\vspace{1pt}
-		\small Timi\c{s}oara, Romania $|$ +40745166873 $|$ \href{mailto:paulhondola@gmail.com}{\underline{paulhondola@gmail.com}}
-		$|$ \href{https://linkedin.com/in/paulhondola}{\underline{linkedin.com/in/paulhondola}} $|$
+		\textbf{\Huge\scshape Paul Hondola}\\[2pt]
+		\small Timi\c{s}oara, Romania \textbar\ +40745166873 \textbar\
+		\href{mailto:paulhondola@gmail.com}{\underline{paulhondola@gmail.com}} \textbar\
+		\href{https://linkedin.com/in/paulhondola}{\underline{linkedin.com/in/paulhondola}} \textbar\
 		\href{https://github.com/paulhondola}{\underline{github.com/paulhondola}}
 	\end{center}
 
-	%-----------EDUCATION-----------
-	\section{Education}
-	\resumeSubHeadingListStart
-
-	\resumeSubheading{Bachelor of Science in Computer Engineering}{Oct. 2023 -- Jul. 2027 (expected)}{Universitatea Politehnica Timi\c{s}oara $|$ GPA: 9.72/10 $|$ Available Jul. -- Sep. 2027}{}
-	\resumeItemListStart
-		\resumeItem{Relevant Coursework: Data Structures and Algorithms, Parallel and Distributed Algorithms, Operating Systems, Computer Architecture, Formal Languages and Compilation Techniques, Software Architecture, Networking, Databases.}
-	\resumeItemListEnd
-
-	\resumeSubHeadingListEnd
-
-	%-----------EXPERIENCE-----------
-	\section{Experience}
-	\resumeSubHeadingListStart
-
-	\resumeSubheading {Software Engineer Intern}{Mar. 2026 -- Present} {Nokia $|$ \emph{Python, pandas, MariaDB, Jenkins, GitLab, Power BI}}{}
-	\resumeItemListStart
-		\resumeItem{Re-architected two financial data pipelines (2 h 15 min + 7 min) into one 8-minute pipeline run every 2 h ($\sim$18$\times$ faster) by vectorizing row-by-row pandas logic and parallelizing data fetching via v2 API parameters and concurrent exports; a prod-vs-dev diff caught silently dropped legacy entries.}
-		\resumeItem{Restored 3 product-management data pipelines broken by an upstream access change with a minimal hotfix (HTML $\rightarrow$ XML export parsing), then proposed and executed a $\sim$90-file rewrite that eliminated duplicated logic through a shared module layer and a uniform index/parser/pipeline structure per data source.}
-	\resumeItemListEnd
-
-	\resumeSubheading {Full Stack Developer Intern}{Jul. 2025 -- Oct. 2025} {Hibyte $|$ \emph{TypeScript, Angular, NestJS, Payload CMS, Supabase}}{}
-	\resumeItemListStart
-		\resumeItem{Built the role-based authentication layer (Supabase JWTs validated by NestJS guards across admin, staff and customer roles) and backend routes for a game-center management proof of concept in a 5-person team.}
-		\resumeItem{Configured 7 Payload CMS collections for non-technical admins and maintained Supabase migrations through continuous schema changes.}
-	\resumeItemListEnd
-
-	\resumeSubheading {Reverse Engineering and Malware Analysis Trainee}{Apr. 2025 -- Jun. 2025} {Bitdefender $\times$ LigaAC $|$ \emph{C, Python, x86 Assembly, IDA Pro, Frida}}{}
-	\resumeItemListStart
-		\resumeItem{Reversed a file-encryption routine from x86 disassembly in IDA Pro and implemented working decryptors in C for 5 file formats, plus a keygen reproducing a licence algorithm from recovered lookup tables and hash logic.}
-		\resumeItem{Unpacked dynamically loaded Android DEX payloads with Frida hooks on DexClassLoader/DexFile and built Python/Java tools to decrypt locker-app data across 8 reverse-engineering labs on purpose-built binaries.}
-	\resumeItemListEnd
-
-	\resumeSubHeadingListEnd
-
-	%-----------PROJECTS-----------
-	\section{Projects}
-	\resumeSubHeadingListStart
-
-	\resumeProjectHeading
-	{\textbf{\href{https://github.com/paulhondola/groundly}{\underline{Groundly}}} (Bachelor Thesis) $|$ \emph{Python, FastMCP, SQLite, bge-m3, GraphRAG}}{Jul. 2026 -- Present}
-	\resumeItemListStart
-		\resumeItem{Built an MCP server (tested with Claude Code and Codex) that indexes course materials into portable single-file knowledge bases, serving hybrid retrieval (bge-m3 dense + learned sparse + BM25, reciprocal rank fusion, cross-encoder reranking) with zero API keys.}
-		\resumeItem{Evaluated 3 GraphRAG retrieval strategies against a reranked hybrid baseline on 124 gold questions across 2 course corpora; after GraphRAG failed to outperform it, removed query-time GraphRAG and the external-model answer pipeline for an MCP-first, zero-key architecture.}
-		\resumeItem{Cut peak indexing memory from $>$16 GB to a flat 5.05 GB independent of document size by profiling with memray and streaming fp16 embeddings in bounded batches into SQLite.}
-	\resumeItemListEnd
-
-	\resumeProjectHeading
-	{\textbf{\href{https://github.com/paulhondola/EchoCare}{\underline{EchoCare}}} (4-person team) $|$ \emph{Python, FastAPI, PostgreSQL, Kotlin, SvelteKit, Twilio, Railway}}{Oct. 2026 -- Present}
-	\resumeItemListStart
-		\resumeItem{Building a safety-check system for seniors living alone, live on Railway staging and production: Twilio check-in calls detect alarm phrases and open incidents for a dispatch team's Kanban board (open / in progress / resolved), refreshed every 15 s.}
-		\resumeItem{Medics register seniors via a four-step Android flow recording consent as an auditable history (withdrawals append, never overwrite), backed by a FastAPI/PostgreSQL service with 194 tests.}
-	\resumeItemListEnd
-
-	\resumeProjectHeading
-	{\textbf{\href{https://github.com/paulhondola/gemm-bench}{\underline{gemm-bench}}} $|$ \emph{Rust, Rayon, Metal, Accelerate, SQLite, Svelte}}{Sep. 2026 -- Oct. 2026}
-	\resumeItemListStart
-		\resumeItem{Built 9 Rust CPU GEMM kernels (cache tiling, Rayon work-stealing, static thread pools, a BLIS-style packed micro-kernel with \texttt{std::simd} register blocking), benchmarked against Apple AMX and Metal GPU backends at 5 precisions.}
-		\resumeItem{Reached 679 GFLOPS f32 with the parallel packed micro-kernel (87\% of the M1 Pro's theoretical NEON peak), vs. 1.9--2.3 TFLOPS on AMX and 3.5 TFLOPS on the GPU.}
-		\resumeItem{Gathered results from 8 machines and 4 contributors into strict-schema SQLite databases, validated in CI on Ubuntu, Windows and macOS (147 Rust tests) and charted in a live \href{https://paulhondola.github.io/gemm-bench/}{\underline{dashboard}}.}
-	\resumeItemListEnd
-
-	\resumeProjectHeading
-	{\textbf{\href{https://github.com/paulhondola/vibecodium}{\underline{Vibecodium}}} $|$ 1st Place, iTEC 2026 $|$ \emph{TypeScript, React, Bun, Supabase, Yjs, Docker}}{Mar. 2026 -- Jun. 2026}
-	\resumeItemListStart
-		\resumeItem{Co-led a 4-person team building a real-time collaborative IDE (Yjs CRDT), owning the workspace UI and REST APIs, and built a Docker code-execution sandbox for 4 languages with 2 GB memory caps, no network access and a 3 s timeout.}
-	\resumeItemListEnd
-
-	\resumeProjectHeading
-	{\textbf{\href{https://github.com/paulhondola/MPI-OpenMP-Image-Processing}{\underline{Distributed Image Processing}}} (Parallel Algorithms coursework) $|$ \emph{C, MPI, OpenMP}}{Dec. 2025 -- Feb. 2026}
-	\resumeItemListStart
-		\resumeItem{Parallelized 2D convolution on images up to 16800$\times$12600 px across 5 execution models (serial, OpenMP, MPI message passing, shared-file I/O, master-worker task pool), reaching a median 6.8$\times$ speedup with 8 MPI processes.}
-	\resumeItemListEnd
-
-	\resumeSubHeadingListEnd
-
-	%-----------TECHNICAL SKILLS-----------
 	\section{Technical Skills}
-	\begin{itemize}[leftmargin=0.15in, label={}]
-		\small{\item{
-		\textbf{Languages}{: Python, C, C++, Rust, Java, TypeScript, SQL, Bash} \\
+	{\small
+	\textbf{Languages:} Python, SQL, TypeScript, Java, Rust, C\\
+	\textbf{Applied AI:} PyTorch, Pydantic AI, retrieval-augmented generation (RAG), Model Context Protocol (MCP), OCR benchmarking, Agent Skills authoring\\
+	\textbf{Web \& Data:} REST API design, relational data modeling, FastAPI, PostgreSQL, React, Svelte, Power BI\\
+	\textbf{Systems \& Delivery:} Linux, Docker, CI/CD (GitHub Actions), Infrastructure as Code (IaC), Railway, performance profiling, SIMD/NEON, MPI, OpenMP\\
+	\textbf{Spoken Languages:} English (C1), Romanian (native)\par
+	}
 
-		\textbf{Parallel and HPC}{: MPI, OpenMP, Rayon, POSIX Threads, SIMD/NEON, Cache Optimization} \\
-
-		\textbf{Systems and Tools}{: Linux, Docker, Jenkins, GitHub Actions, GitLab CI, Railway, Meson, Cargo, Maven, IDA Pro, Frida} \\
-
-		\textbf{Data}{: pandas, NumPy, DuckDB, Parquet, Power BI, PostgreSQL, MariaDB, SQLite} \\
-
-		\textbf{Web}{: React, Angular, Svelte, NestJS, FastAPI, Hono, Supabase} \\
-
-		\textbf{Spoken Languages}{: English (C1/Advanced), Romanian (Native)}
-		}}
+	\section{Experience}
+	\resumeHeading{Software Engineer Intern, Nokia}{Mar. 2026 -- Present}
+		{Python, pandas, MariaDB, Jenkins, GitLab CI, Power BI}
+	\begin{itemize}
+		\item Consolidated two financial data pipelines (2 h 15 min + 7 min) into one 8-minute run, about 18$\times$ faster, by vectorizing pandas operations and fetching exports concurrently. Compared production and development outputs to catch missing legacy records.
+		\item Restored three product-management pipelines after an upstream access change, then led a roughly 90-file rewrite that moved duplicated parsing and pipeline logic into shared modules.
 	\end{itemize}
 
-	%-------------------------------------------
+	\resumeHeading{Full Stack Developer Intern, Hibyte}{Jul. 2025 -- Oct. 2025}
+		{TypeScript, Angular, NestJS, Payload CMS, Supabase}
+	\begin{itemize}
+		\item Built role-based authentication with Supabase JWTs and NestJS guards, implemented backend routes for a game-center management prototype, and configured seven Payload CMS collections.
+	\end{itemize}
+
+	\resumeHeading{Reverse Engineering and Malware Analysis Trainee, Bitdefender $\times$ LigaAC}
+		{Apr. 2025 -- Jun. 2025}{C, Python, x86 Assembly, IDA Pro, Frida}
+	\begin{itemize}
+		\item Analyzed x86 encryption routines and Android DEX loading across eight training labs. Wrote C decryptors for five file formats and used Frida to inspect dynamically loaded code.
+	\end{itemize}
+
+	\section{Education}
+	\resumeHeading{Bachelor of Science in Computer Engineering}{Oct. 2023 -- Jul. 2027 (expected)}
+		{Universitatea Politehnica Timi\c{s}oara \textbar\ GPA: 9.72/10 \textbar\ Available Jul. -- Sep. 2027}
+
+	\section{Projects}
+	\resumeHeading{\href{https://github.com/paulhondola/groundly}{\underline{Groundly}} (Bachelor's Thesis)}
+		{Jul. 2026 -- Present}{Python, FastMCP, FastAPI, SQLite, BGE-M3, PyTorch, MLX, Svelte}
+	\begin{itemize}
+		\item Published a local-first study app on \href{https://pypi.org/project/groundly/}{\underline{PyPI}}. It provides page-cited hybrid retrieval over MCP, course maps, practice tests, and portable SQLite indexes. Added opt-in Tailscale access for phones and tablets via one-time QR pairing.
+		\item Implemented packed FP16 inference in MLX. On an M1 Pro, embedding and reranking were 1.46$\times$ and 1.74$\times$ as fast as PyTorch MPS, and model load fell from 7.7--9.2 s to 1.1--1.4 s. A separate embedder run cut peak memory from 3.8 GB to 2.0--2.3 GB.
+		\item Built an OCR benchmark comparing standard Docling (PyTorch MPS with RapidOCR), MinerU, and Granite-Docling on a fixed sample of 338 English and Romanian pages and images. Page-aware chunking raised the exact-page hit rate in the top eight results from 80\% to 94\% on one course benchmark.
+		\item Compared GraphRAG with hybrid retrieval on 124 labeled questions from two courses and kept the simpler hybrid pipeline after finding no reliable gain from GraphRAG.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/EchoCare}{\underline{EchoCare}} (Technical Lead, four-person team)}
+		{Oct. 2026 -- Present}{Python, FastAPI, PostgreSQL, Twilio, SvelteKit, Kotlin, SwiftUI, Railway}
+	\begin{itemize}
+		\item Led a Railway-deployed check-in prototype for seniors living alone. Twilio connects Romanian calls, and ElevenLabs handles speech-to-text and text-to-speech. A live agent escalates urgent calls to dispatch under server-side rules. A separate agent writes post-call summaries and checks quotes against transcripts.
+		\item Delivered native phone and smartwatch apps. Watches relay check-ins and sensor alerts through paired phones. OCR and a document-analysis agent turn scanned medical PDFs into check-in questions for medic approval.
+		\item Defined Railway IaC for staging and production, covering the API, dashboard, PostgreSQL, and CI-gated deploys.
+	\end{itemize}
+
+	\newpage
+	{\large\bfseries Paul Hondola}\par
+	\section{Additional Projects}
+	\resumeHeading{\href{https://github.com/paulhondola/gemm-bench}{\underline{gemm-bench}}}
+		{Sep. 2026 -- Oct. 2026}{Rust, Rayon, SIMD/NEON, Metal, Accelerate, SQLite, Svelte}
+	\begin{itemize}
+		\item Implemented nine general matrix multiplication (GEMM) kernels in Rust, from cache tiling and Rayon work-stealing to a packed SIMD microkernel. Built benchmarks across five precisions with CPU, Apple AMX, and Metal backends.
+		\item Reached 679 GFLOP/s in FP32 on the M1 Pro with a 10-worker CPU run and 2.89 TFLOP/s end-to-end with a custom Metal GPU shader.
+		\item Stored results in strict-schema SQLite, validated the benchmark harness in CI on Linux, Windows, and macOS, and published an interactive \href{https://paulhondola.github.io/gemm-bench/}{\underline{results dashboard}}.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/vibecodium}{\underline{Vibecodium}} (First Place, iTEC 2026 Web Development)}
+		{Mar. 2026 -- Jun. 2026}{TypeScript, React, Bun, Hono, Supabase, Yjs, Docker}
+	\begin{itemize}
+		\item Co-led a four-person team building a real-time collaborative IDE with Yjs CRDTs. Owned the workspace UI and REST APIs.
+		\item Built the Docker execution endpoint for Python, JavaScript, C++, and Rust with a 2 GB memory cap, disabled network access, and a three-second timeout.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/Brigada-Inginerilor-Amarati/Q2-JEPA}{\underline{Q\texttwosuperior-JEPA}} (Visual World Model)}
+		{Oct. 2026 -- Nov. 2026}{Python, PyTorch, CUDA-Q, Hydra, Google Colab}
+	\begin{itemize}
+		\item Implemented factored and full CUDA-Q swap-test attention kernels for a visual world model and tested their numerical equivalence in simulation.
+		\item Built a resumable three-stage PyTorch pipeline for training, readout, and evaluation. The team used it to compare classical and quantum model variants on MovingMNIST, TaxiBJ, and chess across three seeds. The TaxiBJ forecasts achieved 33--44\% lower mean squared error than a last-frame baseline.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/i-need-a-job}{\underline{Job Radar}}}
+		{Oct. 2026 -- Nov. 2026}{Python, httpx, Pydantic, Groq, GitHub Actions}
+	\begin{itemize}
+		\item Built a daily job digest that queries 26 career endpoints across 25 employers in parallel using nine reusable ATS adapters and custom integrations. Scheduled email delivery through GitHub Actions.
+		\item Added Pydantic response validation, bounded retries, and per-source error isolation. Regex filtering preserves the digest when Groq ranking is unavailable.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/archlens}{\underline{ArchLens}}}
+		{Apr. 2026}{Python, Java, C\#, .NET, PlantUML, yUML}
+	\begin{itemize}
+		\item Built a Python CLI that uses Java and C\# reflection analyzers to generate PlantUML and yUML class diagrams from JAR and .NET DLL files. Validated the Java analyzer's diagrams against reference fixtures.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/Smart-Shopping-Assistant}{\underline{Smart Shopping Assistant}}}
+		{Apr. 2026 -- Jul. 2026}{C\#, ASP.NET Core, Entity Framework Core, PostgreSQL, React, TypeScript}
+	\begin{itemize}
+		\item Built a full-stack shopping app and implemented deterministic promotion pricing and discount calculations in the cart service.
+		\item Built a two-agent workflow that checks available promotions and uses catalog tools to return structured cart recommendations.
+	\end{itemize}
+
+	\resumeHeading{\href{https://github.com/paulhondola/MPI-OpenMP-Image-Processing}{\underline{MPI/OpenMP Image Processing}} (Parallel Algorithms Coursework)}
+		{Dec. 2025 -- Feb. 2026}{C, MPI, OpenMP, Meson}
+	\begin{itemize}
+		\item Implemented 2D convolution on images up to 16,800 $\times$ 12,600 pixels across five execution models, including OpenMP, MPI message passing, shared-file I/O, and a dynamic MPI worker pool. Added pixel-by-pixel checks against serial output.
+		\item Measured a 6.77$\times$ median speedup over serial for MPI message passing across 42 runs with eight MPI ranks and one OpenMP thread per rank.
+	\end{itemize}
 \end{document}
